@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <h1>Automate Conversations with AI-Powered Workflows</h1>
+            <p>Connect any app, automate responses, and deliver intelligent conversations instantly with n8n's powerful automation platform</p>
+            <div class="hero-ctas">
+                <button class="cta-primary" onclick="document.getElementById('chat-container').scrollIntoView({behavior: 'smooth'})">Try Live Demo</button>
+                <button class="cta-secondary" onclick="alert('Demo video coming soon!')">Watch Demo</button>
+            </div>
+            <div class="trust-indicators">
+                <span>✓ No credit card required</span>
+                <span>✓ 2-minute setup</span>
+                <span>✓ 300+ integrations</span>
+            </div>
+        </header>
+
+        <!-- Social Proof Section -->
+        <section class="social-proof">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">500K+</div>
+                    <div class="stat-label">Messages Processed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99.8%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2.4s</div>
+                    <div class="stat-label">Avg Response Time</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chat Interface -->
+        <div id="chat-container" class="chat-container">
+            <div class="chat-header">
+                <h2>Chat</h2>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span id="status-text">Ready</span>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div id="messages" class="messages-area">
+                <div class="message bot-message">
+                    <div class="message-bubble">
+                        <p>Hello! How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suggested Prompts -->
+            <div id="suggested-prompts" class="suggested-prompts">
+                <div class="prompt-label">Try asking:</div>
+                <div class="prompts-container">
+                    <button class="prompt-chip" data-prompt="How can you help me automate my workflow?">How can you help me automate my workflow?</button>
+                    <button class="prompt-chip" data-prompt="What integrations do you support?">What integrations do you support?</button>
+                    <button class="prompt-chip" data-prompt="Show me an example automation">Show me an example automation</button>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                >
+                <button id="send-button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading-indicator" class="loading-indicator" style="display: none;">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>

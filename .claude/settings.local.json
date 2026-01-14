@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Landing page with n8n chat integration\n\n- Hero section with CTAs and trust indicators\n- Social proof statistics section\n- Chat interface with suggested prompts\n- Build script for Vercel env var injection\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
